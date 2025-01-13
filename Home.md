@@ -5,4 +5,4 @@ This is weapon base developed by bitfield.dev for Garry's Mod. It is based on th
 Examples can be found in the examples folder on the repository.
 
 # Future Updates
-Longsword 2.3 is planned to feature new weapon bob/sway effects, built-in compatibility with Insurgency weapon models, more dramatic weapon firing effects, and overall improvements and bugfixes.
+Longsword 2.3.0 is planned to feature new weapon bob/sway effects, built-in compatibility with Insurgency weapon models, more dramatic weapon firing effects, and overhauled melee.
